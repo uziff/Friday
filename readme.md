@@ -89,8 +89,8 @@ The `adaptive-reasoning` plugin scales reasoning effort to the task.
 
 ## 5. Operating principles
 
-1. **Investigate before touching** — no blind destructive changes.
-2. **Reversibility** — back up before changing things.
-3. **Verify afterwards** — services up, no new errors.
-4. **If something live breaks** — revert to the last working version first, investigate second.
-5. **Network safety** — anything internal goes over the tailnet only.
+1. **Investigate before touching**: no blind destructive changes.
+2. **Reversibility**: back up before changing things.
+3. **Verify afterwards**: services up, no new errors.
+4. **If something live breaks**: revert to the last working version first, investigate second.
+5. **Network safety**: anything internal goes over the tailnet only.
