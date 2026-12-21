@@ -1,5 +1,9 @@
+<p align="center">
+  <img src="fridayprofile.png" alt="Friday">
+</p>
+
 # Friday
-Friday is my personal AI. <br>it learns reusable procedures (skills) from completed tasks and stores persistent memory, learns how to do the work correctly, and it can do basically anything. 
+Friday is my personal AI. <br>it learns reusable procedures (skills) from completed tasks and stores persistent memory, <br>learns how to do the work correctly, and it can do basically anything. 
 <br> The whole architecture is based on the [hermes-agent](https://hermesagent.com/).
 
 
