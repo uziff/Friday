@@ -73,8 +73,8 @@ Friday is my personal AI. <br>it learns reusable procedures (skills) from comple
 | **Friday-os** | Default ("Operating System") | GLM 5.3 Flash
 | **Friday-relax** | "Relax" — light tasks | Deepseek v4.1 Flash
 
-The `adaptive-reasoning` plugin scales reasoning effort to the task.
-All models are being used from [berget.ai](https://berget.ai), which if their claims are true, they're the greenest AI company!!
+The `adaptive-reasoning` plugin scales reasoning effort to the task. <br>
+All models are being served by [berget.ai](https://berget.ai), which if their claims are true, they're the greenest AI company!!
 
 ## 4. Channels
 
