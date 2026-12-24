@@ -72,7 +72,7 @@ Friday is my personal AI. <br>it learns reusable procedures (skills) from comple
 | **Friday-super** | the biggest, for heavy work | Kimi K3.1 Pro |
 | **Friday-os** | Default (OS = "Operating System") | GLM 5.3 Flash |
 | **Friday-relax** | light, simple tasks | Deepseek v4.1 Flash |
-| +*Friday-auto** | Auto mode: a decision model picks the best one for the task | Saif 2B |
+| **Friday-auto** | Auto mode: a decision model picks the best one for the task | Saif 2B |
 
 The `adaptive-reasoning` plugin scales reasoning effort to the task. <br>
 All models are being served by [berget.ai](https://berget.ai), which if their claims are true, they're the greenest AI company!!
